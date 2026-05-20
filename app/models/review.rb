@@ -4,4 +4,5 @@ class Review < ApplicationRecord
   RATING = (0..5)
   validates :content, presence: true
   validates :rating, inclusion: { in: RATING }, numericality: { only_integer: true }
+
 end
